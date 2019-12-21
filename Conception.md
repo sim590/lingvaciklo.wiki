@@ -55,7 +55,7 @@ effectue les calculs nécessaires.
 
 **Détection d'un cycle**
 
-L'approche de [Johnson (1970)][johnson] est la première idée à exploiter.
+L'approche de [Johnson (1975)][johnson] est la première idée à exploiter.
 Éventuellement, la stratégie pourrait être améliorée en optant pour [une approche
 en parallèle][parallele] (dérivée de celle de Johnson).
 
