@@ -1,0 +1,1 @@
+Dans ce wiki, nous décrivons les différents éléments théoriques et techniques à mettre en œuvre. Un guide d'utilisation des fonctionnalités trouvera aussi sa place éventuellement.
